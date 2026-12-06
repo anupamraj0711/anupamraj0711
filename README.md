@@ -169,13 +169,7 @@ A hybrid hardware-software surveillance system integrating embedded devices with
 
 ---
 
-# 🐍 Contribution Snake
 
-<div align="center">
-
-![snake gif](https://raw.githubusercontent.com/anupamraj0711/anupamraj0711/output/github-contribution-grid-snake.svg)
-
-</div>
 
 ---
 
